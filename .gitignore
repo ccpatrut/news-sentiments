@@ -14,3 +14,7 @@ wheels/
 
 # Generated news data
 news_*.csv
+reddit_*.csv
+
+# Backup files
+*.backup

@@ -8,13 +8,14 @@ dependencies = [
     "beautifulsoup4>=4.14.2",
     "lxml>=6.0.2",
     "pandas>=2.3.3",
+    "praw>=7.7.1",
     "psycopg2-binary>=2.9.11",
     "python-dotenv>=1.0.1",
     "requests>=2.32.5",
 ]
 
 [project.scripts]
-news_scraper = "main:main"
+news_scraper = "news_scraper.main:main"
 
 [tool.uv]
 package = true
